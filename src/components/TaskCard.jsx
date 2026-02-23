@@ -3,9 +3,14 @@ import "./TaskCard.css";
 import Tag from "./Tag";
 import DeleteIcon from "../assets/delete.png";
 
-const TaskCard = ({ title, tags, handleDelete }) => {
+const TaskCard = ({ title, tags, handleDelete, onDragStart }) => {
   return (
-    <article className="task-card">
+    <article
+      className="task-card"
+      draggable
+      onDragStart={onDragStart}
+      onDragEnd={() => onDragStart(null)}
+    >
       <p className="task-card-description">{title}</p>
       <div className="task-card-bottom">
         <div className="task-card-tags">

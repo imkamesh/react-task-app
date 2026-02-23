@@ -1,6 +1,7 @@
 .task-column-heading {
   display: flex;
   align-items: center;
+  margin-bottom: 15px;
 }
 .task-column-icon {
   width: 30px;
